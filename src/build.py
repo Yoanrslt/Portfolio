@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGE_BY_SLUG = {p["slug"]: p for p in PAGES}
 # Images "photo" (recadrées) ; les autres (diapositives, schémas) sont affichées en entier
 PHOTO_PREFIXES = ("gend-", "armee", "blockout", "hti-plasma", "hti-ceramiques", "hti-implants", "hti-usinage",
-                  "hti-production", "mobilis-prototype", "voyage", "parachut", "profil", "rouge-et-or", "usmb", "libm")
+                  "hti-production", "mobilis-prototype", "voyage", "parachut", "profil", "rouge-et-or", "usmb", "libm", "laval", "curiosite")
 
 
 def is_portrait(img):
