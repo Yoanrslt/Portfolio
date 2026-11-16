@@ -38,7 +38,7 @@ UI = {
         "stats": [("4 ans", "sous-officier de gendarmerie"), ("Jusqu'à 30", "opérateurs encadrés"),
                   ("4", "expériences dans le domaine biomédical et la physiologie humaine"), ("3", "langues : français (langue maternelle), anglais C1, japonais A2")],
         "about_kicker": "Profil",
-        "about_title": "Résoudre des problèmes concrets, transmettre, travail en équipe",
+        "about_title": "Résoudre des problèmes concrets, transmettre et travailler en équipe",
         "about": [
             "Ma reprise d'études m'a apporté la brique technique qui me manquait. En parallèle de mon cursus, mes stages en laboratoire et en entreprise, ainsi que mon projet de dispositif médical de rééducation, m'ont donné la rigueur scientifique, l'esprit d'analyse et une compréhension concrète des exigences du secteur.",
             "En gendarmerie, j'ai appris à gérer la pression, à agir avec méthode et rigueur dans l'urgence et à adapter mon discours à chaque interlocuteur. J'y ai développé le goût du challenge, de la pédagogie et de la gestion de conflit.",
@@ -123,7 +123,7 @@ UI = {
         "stats": [("4 yrs", "as a Gendarmerie NCO"), ("Up to 30", "team members led"),
                   ("4", "experiences in biomedical engineering and human physiology"), ("3", "languages: French (native), English C1, Japanese A2")],
         "about_kicker": "Profile",
-        "about_title": "Solving real problems, sharing knowledge, teamwork",
+        "about_title": "Solving real problems, sharing knowledge and working as a team",
         "about": [
             "Going back to university gave me the technical foundation I was missing. Alongside my studies, my laboratory and industry internships, as well as my rehabilitation medical device project, gave me scientific rigour, analytical thinking and a hands-on understanding of the sector's requirements.",
             "In the Gendarmerie, I learned to handle pressure, to act methodically and rigorously in urgent situations and to adapt to every audience. It gave me a taste for challenges, teaching and conflict management.",
@@ -499,14 +499,14 @@ PAGES = [
         "cover": "usmb-presidence.jpg", "cover_class": "wide",
         "gallery": [],
         "fr": {
-            "title": "Licence STAPS – Ergonomie et Performance Sportive",
+            "title": "Licence STAPS – Ergonomie du sport et performance motrice",
             "short": "Licence STAPS",
             "org": "Université Savoie Mont Blanc · année d'échange à l'Université Laval",
             "place": "Chambéry · Québec",
             "period": "2023 – 2025",
             "role": "Admis directement en 2e année par validation des acquis (VAPP)",
             "summary": "Une licence centrée sur la physiologie, la biomécanique et la recherche expérimentale, dont une année complète en échange universitaire au Québec.",
-            "timeline": "Admis directement en L2 par validation des acquis, puis 3e année en échange à l'Université Laval (Québec). Deux stages de recherche.",
+            "timeline": "Admis directement en L2 par validation des acquis, puis 3e année en échange à l'Université Laval (Québec).",
             "sections": [
                 ("Une reprise d'études", "<p>Après quatre ans en gendarmerie, j'ai été admis directement en deuxième année de licence grâce à une <strong>validation des acquis professionnels et personnels (VAPP)</strong>. Mon projet : construire une carrière autour de deux domaines que je considère complémentaires, la physiologie humaine et les sciences.</p>"),
                 ("Ce que j'y ai appris", "<ul><li>Physiologie, biomécanique et sciences du corps humain en contexte médical.</li><li>Mise en place de protocoles expérimentaux et collecte de données en laboratoire.</li><li>Recherche expérimentale, avec deux stages réalisés à mon initiative : au LIBM (Chambéry) puis au CIRRIS (Québec).</li><li>Autonomie et adaptation à un environnement universitaire nord-américain, en parallèle de jobs étudiants (agent de sécurité à Chambéry, préparateur physique à Québec).</li></ul>"),
@@ -514,14 +514,14 @@ PAGES = [
             "skills": ["Physiologie", "Biomécanique", "Protocoles expérimentaux", "Collecte de données", "Recherche", "Adaptabilité"],
         },
         "en": {
-            "title": "BSc in Sport Science – Ergonomics and Sports Performance",
+            "title": "BSc in Sport Science – Sport Ergonomics and Motor Performance",
             "short": "BSc Sport Science",
             "org": "Université Savoie Mont Blanc · exchange year at Université Laval",
             "place": "Chambéry, France · Quebec City, Canada",
             "period": "2023 – 2025",
             "role": "Admitted directly into year 2 through recognition of prior experience (VAPP)",
             "summary": "A degree focused on physiology, biomechanics and experimental research, including a full exchange year in Quebec.",
-            "timeline": "Admitted directly into year 2 through recognition of prior experience, then year 3 as an exchange student at Université Laval (Quebec). Two research internships.",
+            "timeline": "Admitted directly into year 2 through recognition of prior experience, then year 3 as an exchange student at Université Laval (Quebec).",
             "sections": [
                 ("Going back to university", "<p>After four years in the Gendarmerie, I was admitted directly into the second year of the degree through <strong>recognition of prior professional and personal experience (VAPP)</strong>. My plan: build a career around two fields I see as complementary, human physiology and science.</p>"),
                 ("What I learned", "<ul><li>Physiology, biomechanics and human body sciences in a medical context.</li><li>Setting up experimental protocols and collecting laboratory data.</li><li>Experimental research, with two internships I sought out myself: at LIBM (Chambéry), then at CIRRIS (Quebec).</li><li>Autonomy and adaptation to a North American university, alongside student jobs (security guard in Chambéry, strength coach in Quebec).</li></ul>"),
