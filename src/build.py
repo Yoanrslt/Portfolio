@@ -291,7 +291,7 @@ def build_home(lang):
       <p class="availability reveal"><span class="pulse" aria-hidden="true"></span>{esc(u['availability'])}</p>
     </div>
     <div class="hero-photo reveal">
-      <div class="photo-ring"><img src="{asset(f, 'img/profil.jpg')}" alt="{esc(u['photo_alt'])}" width="900" height="1080"></div>
+      <div class="photo-ring"><img src="{versioned(f, 'img/profil.jpg')}" alt="{esc(u['photo_alt'])}" width="900" height="1080"></div>
     </div>
   </div>
   <div class="wrap"><div class="stats reveal">{stats}</div></div>
