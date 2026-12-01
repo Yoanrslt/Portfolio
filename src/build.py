@@ -120,6 +120,26 @@ def head(lang, from_file, title, desc, other_file):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="{versioned(from_file, 'css/style.css')}">
+<script>
+/* Mesure d'audience sans cookie (GoatCounter) : pages vues et clics sur les contacts / lettres. */
+(function () {{
+  var sites = {{"yoan-rousselot-portfolio": "principal", "rousselot-yoan-portfolio": "rousselot-yoan", "yoan-rousselot-portfolio-v1": "v1"}};
+  var site = sites[location.hostname.split(".")[0]] || location.hostname;
+  window.goatcounter = {{path: function (p) {{ return "/" + site + p; }}}};
+  document.addEventListener("click", function (ev) {{
+    var a = ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a || !window.goatcounter.count) return;
+    var h = a.getAttribute("href"), n = "";
+    if (/^mailto:/.test(h)) n = "clic-email";
+    else if (/^tel:/.test(h)) n = "clic-appel";
+    else if (/^sms:/.test(h)) n = "clic-sms";
+    else if (/linkedin\\.com/.test(h)) n = "clic-linkedin";
+    else if (/\\.pdf(\\?|$)/.test(h)) n = "lettre-" + h.split("?")[0].split("/").pop().split(".pdf")[0].replace("lettre-", "").replace("recommandation-", "");
+    if (n) window.goatcounter.count({{path: "/" + site + "/" + n, title: n, event: true}});
+  }});
+}})();
+</script>
+<script data-goatcounter="https://rousselot-yoan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 """
 
