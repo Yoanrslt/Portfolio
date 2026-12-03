@@ -558,49 +558,6 @@ PAGES = [
         },
     },
     {
-        "slug": "plaque-femorale-distale", "section": "projects", "kind": "project", "year": "2026",
-        "cover": "plaque-femorale-courbe.jpg",
-        "gallery": [],
-        "fr": {
-            "title": "Plaque fémorale distale : essai d'un montage d'ostéosynthèse",
-            "short": "Plaque fémorale distale",
-            "tag": "Projet de Master 2",
-            "org": "Modélisation numérique et essais · Master 2 BTI, Aix-Marseille Université",
-            "place": "Marseille",
-            "period": "Nov. 2026",
-            "role": "Projet en trinôme",
-            "summary": "Essai de compression d'une plaque verrouillée posée sur une fracture supracondylienne d'un fémur synthétique, confronté à la littérature.",
-            "timeline": "Revue de littérature et essai de compression d'une plaque fémorale distale verrouillée sur fémur synthétique.",
-            "highlights": [("119 N/mm", "rigidité axiale mesurée"), ("369 N", "effort au contact des fragments"), ("441 N", "charge cible, marche avec béquilles")],
-            "sections": [
-                ("Problématique", "<p>Les fractures du fémur distal sont souvent traitées par une <strong>plaque latérale verrouillée</strong> posée en pontage. La question posée : un montage mixte (2 vis bicorticales, 5 monocorticales) supporte-t-il la charge de la <strong>marche avec béquilles</strong> sur une fracture sans contact osseux ?</p><p>Notre revue de littérature a fait ressortir trois paramètres qui pilotent la rigidité du montage : la <strong>longueur de travail</strong> entre les vis les plus proches du foyer, la <strong>densité de vis</strong> (souvent recommandée entre 0,4 et 0,5) et le <strong>contact au foyer</strong>.</p>"),
-                ("Méthode", "<ul><li>Fémur synthétique Sawbones, plaque anatomique de 17 trous, 7 vis (densité de 0,41).</li><li>Fracture supracondylienne créée avec un écart d'environ 6 mm entre les fragments.</li><li>Compression axiale à 2 mm/min, acquisition de la force et du déplacement à 100 Hz.</li><li>Charge cible : 60 kg × 9,81 × 1,5 / 2 = 441 N (facteur de marche de 1,5, décharge de 50 % par les béquilles).</li><li>Analyse : rigidité par régression linéaire, limite élastique par la méthode de la droite décalée, énergie absorbée par intégration.</li></ul>"),
-                ("Résultats", "[[fig:plaque-femorale-courbe.jpg|Courbe force-déplacement : l'essai s'arrête au contact des fragments, avant la charge cible]]<p>Le montage reste linéaire jusqu'à environ 2 mm, puis s'assouplit progressivement. Les fragments sont entrés en contact à <strong>369 N</strong>, soit 84 % de la charge cible. Après l'essai, ni la plaque ni les vis ne sont déformées, et le Sawbones n'est pas fissuré.</p>[[stats:119 N/mm~rigidité axiale (R² = 0,998);263 N~limite élastique conventionnelle;0,82 J~énergie absorbée jusqu'au contact]]"),
-                ("Discussion", "<p>La rigidité mesurée est environ <strong>huit fois plus faible</strong> que celle d'un montage proche décrit dans la littérature (environ 1 000 N/mm). Trois raisons l'expliquent :</p><ul><li>la plaque, excentrée, ponte seule le foyer et travaille en flexion, ce qui referme l'écart d'un seul côté ;</li><li>le bloc condylien est surtout fixé par des vis monocorticales, y compris la plus proche du foyer, une configuration associée à une perte de rigidité ;</li><li>le déplacement est mesuré à la traverse et inclut la déformation du socle et de la machine.</li></ul><p>En clinique, ce montage laisserait le foyer se mettre en charge dès l'appui partiel.</p>"),
-            ],
-            "skills": ["Revue de littérature", "Essais mécaniques", "Machine de traction-compression", "Traitement de données d'essai", "Ostéosynthèse", "Analyse critique", "Travail en équipe"],
-        },
-        "en": {
-            "title": "Distal femoral plate: testing a fracture fixation construct",
-            "short": "Distal femoral plate",
-            "tag": "MSc year 2 project",
-            "org": "Numerical modelling and testing · MSc year 2, Aix-Marseille University",
-            "place": "Marseille, France",
-            "period": "Nov. 2026",
-            "role": "Team of three",
-            "summary": "Compression test of a locking plate fixed across a supracondylar fracture of a synthetic femur, compared with the literature.",
-            "timeline": "Literature review and compression test of a locking distal femoral plate on a synthetic femur.",
-            "highlights": [("119 N/mm", "measured axial stiffness"), ("369 N", "force when the fragments touched"), ("441 N", "target load, walking with crutches")],
-            "sections": [
-                ("Research question", "<p>Distal femur fractures are often treated with a <strong>lateral locking plate</strong> used as a bridge. The question: can a mixed construct (2 bicortical and 5 monocortical screws) carry the load of <strong>walking with crutches</strong> on a fracture with no bone contact?</p><p>Our literature review highlighted three parameters that drive construct stiffness: the <strong>working length</strong> between the screws closest to the fracture, the <strong>screw density</strong> (often recommended between 0.4 and 0.5) and <strong>contact at the fracture site</strong>.</p>"),
-                ("Method", "<ul><li>Sawbones synthetic femur, 17-hole anatomical plate, 7 screws (density of 0.41).</li><li>Supracondylar fracture created with a gap of about 6 mm between the fragments.</li><li>Axial compression at 2 mm/min, force and displacement recorded at 100 Hz.</li><li>Target load: 60 kg × 9.81 × 1.5 / 2 = 441 N (gait factor of 1.5, 50% offloading with crutches).</li><li>Analysis: stiffness by linear regression, yield point by the offset method, absorbed energy by integration.</li></ul>"),
-                ("Results", "[[fig:plaque-femorale-courbe.jpg|Force-displacement curve: the test stops when the fragments touch, before the target load]]<p>The construct stays linear up to about 2 mm, then gradually softens. The fragments came into contact at <strong>369 N</strong>, 84% of the target load. After the test, neither the plate nor the screws were deformed and the Sawbones was not cracked.</p>[[stats:119 N/mm~axial stiffness (R² = 0.998);263 N~offset yield point;0.82 J~energy absorbed up to contact]]"),
-                ("Discussion", "<p>The measured stiffness is about <strong>eight times lower</strong> than for a similar construct in the literature (around 1,000 N/mm). Three reasons explain it:</p><ul><li>the off-centre plate bridges the fracture on its own and works in bending, so the gap closes on one side only;</li><li>the condylar block is mostly held by monocortical screws, including the one closest to the fracture, a configuration linked to a loss of stiffness;</li><li>displacement is measured at the crosshead and includes the deformation of the base and the machine.</li></ul><p>Clinically, this construct would let the fracture site take load as soon as partial weight bearing starts.</p>"),
-            ],
-            "skills": ["Literature review", "Mechanical testing", "Universal testing machine", "Test data processing", "Fracture fixation", "Critical analysis", "Teamwork"],
-        },
-    },
-    {
         "slug": "cirris", "section": "experiences", "kind": "exp", "year": "2025", "letter": "laval",
         "cover": "laval-campus.jpg",
         "gallery": [],
@@ -847,7 +804,7 @@ TIMELINE_ORDER = ["hti-technologies", "mobilis", "master-bti", "cirris", "jobs-e
 # Ordre des pages de détail (navigation précédent / suivant). Les projets de Master 2
 # ont leur page mais n'apparaissent pas dans la frise du parcours.
 DETAIL_ORDER = ["hti-technologies", "mobilis", "gouttiere-bruxisme", "arthrodese-t12-l1", "col-du-femur",
-                "plaque-femorale-distale", "master-bti", "cirris", "jobs-etudiants", "libm",
+                "master-bti", "cirris", "jobs-etudiants", "libm",
                 "licence-staps", "gendarmerie", "premieres-experiences"]
 
 # Projets mis en avant (slug de page, tags)
@@ -864,9 +821,6 @@ PROJECTS = [
     {"slug": "col-du-femur", "image": "femur-carte.jpg",
      "fr": {"title": "Fracture du col du fémur", "text": "Du scanner au calcul par éléments finis : à partir de quelle hauteur de chute le col du fémur casse-t-il ?", "tags": ["Mimics", "Abaqus", "Éléments finis"]},
      "en": {"title": "Femoral neck fracture", "text": "From CT scan to finite element analysis: from what fall height does the femoral neck break?", "tags": ["Mimics", "Abaqus", "FEA"]}},
-    {"slug": "plaque-femorale-distale", "image": "plaque-femorale-courbe.jpg",
-     "fr": {"title": "Essai d'une plaque fémorale distale", "text": "Essai de compression d'un montage d'ostéosynthèse sur fémur synthétique, confronté à la littérature.", "tags": ["Essais mécaniques", "Ostéosynthèse", "Analyse de données"]},
-     "en": {"title": "Testing a distal femoral plate", "text": "Compression test of a fracture fixation construct on a synthetic femur, compared with the literature.", "tags": ["Mechanical testing", "Fracture fixation", "Data analysis"]}},
     {"slug": "libm", "image": "libm-campus.jpg",
      "fr": {"title": "Protocole force-vitesse au tirage vertical", "text": "Protocole et dispositif de mesure conçus en autonomie, validité et reproductibilité d'un test, 30 participants.", "tags": ["Biomécanique", "Instrumentation", "Statistiques"]},
      "en": {"title": "Force-velocity protocol for a vertical pull", "text": "Protocol and measurement setup designed independently; test validity and reliability with 30 participants.", "tags": ["Biomechanics", "Instrumentation", "Statistics"]}},
