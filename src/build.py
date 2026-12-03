@@ -15,7 +15,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from content import (BEYOND, EXTRA_TIMELINE, LETTERS, PAGES, PERSON, PROJECTS,  # noqa: E402
+from content import (BEYOND, DETAIL_ORDER, EXTRA_TIMELINE, LETTERS, PAGES, PERSON, PROJECTS,  # noqa: E402
                      SKILLS, TIMELINE_ORDER, UI)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -472,7 +472,7 @@ def build_detail(lang, p, prev_p, next_p):
 </div>"""
 
     chips = "".join(f"<li>{esc(s)}</li>" for s in d["skills"])
-    tag = u["type_labels"][p["kind"]]
+    tag = d.get("tag") or u["type_labels"][p["kind"]]
 
     def nav_link(q, label, cls):
         if not q:
@@ -534,7 +534,7 @@ def write(rel, content):
 
 
 def main():
-    ordered = [PAGE_BY_SLUG[s] for s in TIMELINE_ORDER if isinstance(s, str)]
+    ordered = [PAGE_BY_SLUG[s] for s in DETAIL_ORDER]
     for lang in ("fr", "en"):
         write(*build_home(lang))
         for i, p in enumerate(ordered):

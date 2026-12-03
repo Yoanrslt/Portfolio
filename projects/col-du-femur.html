@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Col du fémur : de quel étage peut-on sauter ? · Col du fémur · Yoan Rousselot</title>
+<meta name="description" content="Du scanner au calcul par éléments finis : estimer la hauteur de chute à partir de laquelle le col du fémur se fracture.">
+<meta name="author" content="Yoan Rousselot">
+<meta property="og:title" content="Col du fémur : de quel étage peut-on sauter ? · Col du fémur · Yoan Rousselot">
+<meta property="og:description" content="Du scanner au calcul par éléments finis : estimer la hauteur de chute à partir de laquelle le col du fémur se fracture.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/img/profil.jpg">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="alternate" hreflang="en" href="../en/projects/col-du-femur.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css?v=37c1ba2a">
+<script>
+/* Mesure d'audience sans cookie (GoatCounter) : pages vues et clics sur les contacts / lettres. */
+(function () {
+  var sites = {"yoan-rousselot-portfolio": "principal", "rousselot-yoan-portfolio": "rousselot-yoan", "yoan-rousselot-portfolio-v1": "v1"};
+  var site = sites[location.hostname.split(".")[0]] || location.hostname;
+  window.goatcounter = {path: function (p) { return "/" + site + p; }};
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a || !window.goatcounter.count) return;
+    var h = a.getAttribute("href"), n = "";
+    if (/^mailto:/.test(h)) n = "clic-email";
+    else if (/^tel:/.test(h)) n = "clic-appel";
+    else if (/^sms:/.test(h)) n = "clic-sms";
+    else if (/linkedin\.com/.test(h)) n = "clic-linkedin";
+    else if (/\.pdf(\?|$)/.test(h)) n = "lettre-" + h.split("?")[0].split("/").pop().split(".pdf")[0].replace("lettre-", "").replace("recommandation-", "");
+    if (n) window.goatcounter.count({path: "/" + site + "/" + n, title: n, event: true});
+  });
+})();
+</script>
+<script data-goatcounter="https://rousselot-yoan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body class="detail">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Yoan Rousselot">
+      <span class="monogram">YR</span><span class="brand-name">Yoan Rousselot</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation">
+      <ul id="nav-list"><li><a href="../index.html#profil" data-nav="profil">Profil</a></li><li><a href="../index.html#competences" data-nav="competences">Compétences</a></li><li><a href="../index.html#parcours" data-nav="parcours">Parcours</a></li><li><a href="../index.html#projets" data-nav="projets">Projets</a></li><li><a href="../index.html#recommandations" data-nav="recommandations">Recommandations</a></li><li><a href="../index.html#contact" data-nav="contact">Contact</a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <span class="current" aria-current="true">FR</span>
+        <a href="../en/projects/col-du-femur.html" hreflang="en" lang="en" title="Read in English">EN</a>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Menu">
+        <svg class="ico open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico shut" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" class="detail-main">
+<section class="detail-hero">
+  <div class="wrap">
+    <a class="back" href="../index.html#projets"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Retour aux projets</a>
+    <div class="detail-hero-grid">
+      <div>
+        <p class="eyebrow reveal"><span class="tag tag-project">Projet de Master 2</span> Nov. 2026</p>
+        <h1 class="reveal">Col du fémur : de quel étage peut-on sauter ?</h1>
+        <p class="detail-org reveal">Modélisation numérique · Master 2 BTI, Aix-Marseille Université</p>
+        <p class="lead reveal">Du scanner au calcul par éléments finis : estimer la hauteur de chute à partir de laquelle le col du fémur se fracture.</p>
+      </div>
+      <div class="detail-cover fit reveal"><img src="../assets/img/femur-mises.jpg?v=21d08a2d" alt="Col du fémur : de quel étage peut-on sauter ?"></div>
+    </div>
+    <div class="highlights reveal"><div class="highlight"><span class="stat-value">5,5 m</span><span class="stat-label">hauteur de chute limite estimée</span></div><div class="highlight"><span class="stat-value">43,8 kN</span><span class="stat-label">effort critique sur la hanche</span></div><div class="highlight"><span class="stat-value">&lt; 1 000</span><span class="stat-label">nœuds imposés pour le maillage</span></div></div>
+  </div>
+</section>
+<div class="wrap detail-grid">
+  <article class="detail-content"><section class="detail-block reveal"><h2>La question</h2><p>De quel étage d'un immeuble peut-on sauter sans se fracturer le col du fémur ? Pour y répondre, nous avons parcouru toute la chaîne de modélisation : image médicale, modèle 3D, maillage, calcul par éléments finis et critère de rupture.</p></section><section class="detail-block reveal"><h2>Du scanner au maillage</h2><ul><li><strong>Segmentation dans Mimics</strong> : seuillage os, puis correction coupe par coupe pour refermer la cavité médullaire et séparer le fémur du bassin.</li><li><strong>Préparation dans 3-matic</strong> : conservation du fémur proximal, réparation des triangles défectueux, lissage avec moins de 2 % de perte de volume. Contrôle anatomique : tête de 26,5 mm de rayon, angle cervico-diaphysaire de 129,6°, antéversion de 18,7°, dans la norme adulte.</li><li><strong>Maillage</strong> en tétraèdres linéaires (C3D4), moins de 1 000 nœuds, importé dans Abaqus.</li><li><strong>Matériau</strong> : os cortical élastique linéaire, E = 17 000 MPa, ν = 0,3.</li></ul><figure class="inline-fig"><button class="g-open fit" data-src="../assets/img/femur-modele.jpg?v=974db00a" data-caption="Modèle Abaqus : base encastrée, charge répartie sur la tête fémorale" aria-label="Modèle Abaqus : base encastrée, charge répartie sur la tête fémorale"><img src="../assets/img/femur-modele.jpg?v=974db00a" alt="Modèle Abaqus : base encastrée, charge répartie sur la tête fémorale" loading="lazy"></button><figcaption>Modèle Abaqus : base encastrée, charge répartie sur la tête fémorale</figcaption></figure></section><section class="detail-block reveal"><h2>De la hauteur à l&#x27;effort</h2><p>Sans muscles ni tissus mous, l'énergie de la chute n'est absorbée que par la déformation de la chaîne fémur-tibia, assimilée à un ressort. Pour une personne de 70 kg qui se réceptionne sur les deux jambes, chaque hanche reçoit la moitié de la masse.</p><div class="tiles formulas"><div class="tile"><span class="tile-value">m g (h + δ) = ½ k δ²</span><span class="tile-label">bilan d&#x27;énergie de la chute</span></div><div class="tile"><span class="tile-value">F = m g + √((m g)² + 2 m g h k)</span><span class="tile-label">effort maximal sur la hanche</span></div><div class="tile"><span class="tile-value">k ≈ 0,5 kN/mm</span><span class="tile-label">raideur du fémur et du tibia en série</span></div></div><p>Quatre chargements ont été calculés, du saut de 25 cm au saut du 1er étage (3 m, 32,4 kN).</p></section><section class="detail-block reveal"><h2>Critère de rupture</h2><p>Pour l'os, la <strong>déformation principale</strong> prédit mieux la rupture que la contrainte de von Mises. Nous avons retenu une limite de 0,73 % en traction (Schileo et al., 2008), avec les contraintes limites de Reilly et Burstein (1975) comme contrôle.</p><figure class="inline-fig"><button class="g-open fit" data-src="../assets/img/femur-mises.jpg?v=21d08a2d" data-caption="Contrainte de von Mises pour 32,4 kN (saut du 1er étage) : maximum de 126 MPa à la base du col" aria-label="Contrainte de von Mises pour 32,4 kN (saut du 1er étage) : maximum de 126 MPa à la base du col"><img src="../assets/img/femur-mises.jpg?v=21d08a2d" alt="Contrainte de von Mises pour 32,4 kN (saut du 1er étage) : maximum de 126 MPa à la base du col" loading="lazy"></button><figcaption>Contrainte de von Mises pour 32,4 kN (saut du 1er étage) : maximum de 126 MPa à la base du col</figcaption></figure><figure class="inline-fig"><button class="g-open fit" data-src="../assets/img/femur-deformation.jpg?v=78fdf0b7" data-caption="Déformation principale maximale pour 32,4 kN : 0,54 %, sur la face supérieure du col" aria-label="Déformation principale maximale pour 32,4 kN : 0,54 %, sur la face supérieure du col"><img src="../assets/img/femur-deformation.jpg?v=78fdf0b7" alt="Déformation principale maximale pour 32,4 kN : 0,54 %, sur la face supérieure du col" loading="lazy"></button><figcaption>Déformation principale maximale pour 32,4 kN : 0,54 %, sur la face supérieure du col</figcaption></figure></section><section class="detail-block reveal"><h2>Résultat et limites</h2><p>Le comportement est linéaire (0,0167 % de déformation par kN) : la limite en traction est atteinte vers <strong>43,8 kN</strong>, soit une chute d'environ <strong>5,5 m</strong>.</p><div class="tiles"><div class="tile"><span class="tile-value">1er étage (3 m)</span><span class="tile-label">pas de fracture, marge de 26 %</span></div><div class="tile"><span class="tile-value">5,5 m</span><span class="tile-label">seuil estimé, 43,8 kN</span></div><div class="tile"><span class="tile-value">2e étage (6 m)</span><span class="tile-label">fracture du col prédite</span></div></div><p><strong>Limites.</strong> Un fémur entièrement cortical est trois à quatre fois plus résistant qu'un fémur réel, qui casse entre 8 et 12 kN lors des essais. La déformation en compression n'a pas été extraite et pourrait abaisser le seuil. Le modèle sert surtout à maîtriser la démarche, pas à donner une hauteur exacte.</p></section></article>
+  <aside class="detail-aside">
+    <div class="card facts reveal">
+      <p class="kicker">En bref</p>
+      <dl>
+        <dt>Période</dt><dd>Nov. 2026</dd>
+        <dt>Lieu</dt><dd>Marseille</dd>
+        <dt>Rôle</dt><dd>Projet en binôme</dd>
+      </dl>
+      <p class="kicker">Compétences mobilisées</p>
+      <ul class="chips"><li>Mimics</li><li>3-matic</li><li>Abaqus</li><li>Maillage</li><li>Éléments finis</li><li>Critères de rupture osseuse</li><li>Bilan énergétique</li><li>Analyse critique</li></ul>
+    </div>
+    
+  </aside>
+</div>
+<div class="wrap">
+  <nav class="prev-next" aria-label="Précédent / Suivant">
+    <a class="pn pn-prev" href="arthrodese-t12-l1.html"><span class="muted small">Précédent</span><strong>Plaque T12–L1</strong></a>
+    <a class="pn pn-next" href="plaque-femorale-distale.html"><span class="muted small">Suivant</span><strong>Plaque fémorale distale</strong></a>
+  </nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="copy">© 2026 Yoan Rousselot</p>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true">
+  <button class="lb-close" aria-label="Fermer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-nav lb-prev" aria-label="Précédent"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-nav lb-next" aria-label="Suivant"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+<script src="../assets/js/main.js?v=9fd43ae2" defer></script>
+</body>
+</html>

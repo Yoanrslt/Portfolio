@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Occlusal splint: testing 3D-printed dental resins · Bruxism project · Yoan Rousselot</title>
+<meta name="description" content="Mechanical characterisation of two 3D-printed dental resins and design of a test rig to load an occlusal splint in compression.">
+<meta name="author" content="Yoan Rousselot">
+<meta property="og:title" content="Occlusal splint: testing 3D-printed dental resins · Bruxism project · Yoan Rousselot">
+<meta property="og:description" content="Mechanical characterisation of two 3D-printed dental resins and design of a test rig to load an occlusal splint in compression.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../../assets/img/profil.jpg">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="alternate" hreflang="fr" href="../../projects/gouttiere-bruxisme.html">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+<link rel="stylesheet" href="../../assets/css/style.css?v=37c1ba2a">
+<script>
+/* Mesure d'audience sans cookie (GoatCounter) : pages vues et clics sur les contacts / lettres. */
+(function () {
+  var sites = {"yoan-rousselot-portfolio": "principal", "rousselot-yoan-portfolio": "rousselot-yoan", "yoan-rousselot-portfolio-v1": "v1"};
+  var site = sites[location.hostname.split(".")[0]] || location.hostname;
+  window.goatcounter = {path: function (p) { return "/" + site + p; }};
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a || !window.goatcounter.count) return;
+    var h = a.getAttribute("href"), n = "";
+    if (/^mailto:/.test(h)) n = "clic-email";
+    else if (/^tel:/.test(h)) n = "clic-appel";
+    else if (/^sms:/.test(h)) n = "clic-sms";
+    else if (/linkedin\.com/.test(h)) n = "clic-linkedin";
+    else if (/\.pdf(\?|$)/.test(h)) n = "lettre-" + h.split("?")[0].split("/").pop().split(".pdf")[0].replace("lettre-", "").replace("recommandation-", "");
+    if (n) window.goatcounter.count({path: "/" + site + "/" + n, title: n, event: true});
+  });
+})();
+</script>
+<script data-goatcounter="https://rousselot-yoan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body class="detail">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Yoan Rousselot">
+      <span class="monogram">YR</span><span class="brand-name">Yoan Rousselot</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation">
+      <ul id="nav-list"><li><a href="../index.html#profil" data-nav="profil">Profile</a></li><li><a href="../index.html#competences" data-nav="competences">Skills</a></li><li><a href="../index.html#parcours" data-nav="parcours">Journey</a></li><li><a href="../index.html#projets" data-nav="projets">Projects</a></li><li><a href="../index.html#recommandations" data-nav="recommandations">References</a></li><li><a href="../index.html#contact" data-nav="contact">Contact</a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <span class="current" aria-current="true">EN</span>
+        <a href="../../projects/gouttiere-bruxisme.html" hreflang="fr" lang="fr" title="Lire en français">FR</a>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Menu">
+        <svg class="ico open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico shut" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" class="detail-main">
+<section class="detail-hero">
+  <div class="wrap">
+    <a class="back" href="../index.html#projets"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to projects</a>
+    <div class="detail-hero-grid">
+      <div>
+        <p class="eyebrow reveal"><span class="tag tag-project">Tutored research project</span> Sept. 2026 – Jan. 2027</p>
+        <h1 class="reveal">Occlusal splint: testing 3D-printed dental resins</h1>
+        <p class="detail-org reveal">Tutored research project · MSc year 2, with the Institute of Movement Sciences (CNRS, AMU) and the Marseille School of Dentistry</p>
+        <p class="lead reveal">Mechanical characterisation of two 3D-printed dental resins and design of a test rig to load an occlusal splint in compression.</p>
+      </div>
+      <div class="detail-cover fit reveal"><img src="../../assets/img/bruxisme-eprouvettes.jpg?v=af1db2fb" alt="Occlusal splint: testing 3D-printed dental resins"></div>
+    </div>
+    <div class="highlights reveal"><div class="highlight"><span class="stat-value">2 resins</span><span class="stat-label">3D-printed, one rigid and one soft</span></div><div class="highlight"><span class="stat-value">50 to 1000 N</span><span class="stat-label">force range used in the tests</span></div><div class="highlight"><span class="stat-value">7 s</span><span class="stat-label">simulated length of a clenching episode</span></div></div>
+  </div>
+</section>
+<div class="wrap detail-grid">
+  <article class="detail-content"><section class="detail-block reveal"><h2>Context</h2><p>Bruxism is involuntary clenching or grinding of the teeth, often at night. To protect the teeth and joints, dentists prescribe an <strong>occlusal splint</strong>, increasingly 3D-printed from a digital impression.</p><p>The project is part of a wider research effort: another student group is building a <strong>numerical model of the mandible and the splint</strong>. Our job is to provide it with mechanical properties measured on the materials actually used.</p></section><section class="detail-block reveal"><h2>What the literature says</h2><p>Our literature review showed that:</p><ul><li>splints are mostly tested in <strong>three-point bending</strong> (ISO 20795-1), hardness and wear, often after ageing in a wet environment;</li><li>there is <strong>no standard dedicated to occlusal splints</strong>: protocols vary from one study to the next and results are hard to compare;</li><li>PMMA remains the reference material; printed resins absorb more water and are less stiff; some splints combine a hard layer and a soft layer.</li></ul><p>Since clenching is not bending, we chose to justify and set up <strong>compression tests</strong>, closer to the real loading.</p></section><section class="detail-block reveal"><h2>Test protocol</h2><ul><li><strong>Tensile tests</strong> on printed specimens fitted with <strong>strain gauges</strong>, to measure the Young's modulus and Poisson's ratio of each resin.</li><li><strong>Compression</strong> on bi-material samples (1 mm of soft resin and 1 mm of rigid resin), compared with 2 mm homogeneous controls.</li><li><strong>Compression on a splint</strong>: forces from 50 to 1000 N, quasi-static and dynamic tests, with a simulated 7 s clench, the average length of a bruxism episode.</li><li>Tests carried out on the ISM experimental platform and at Centrale Méditerranée.</li></ul><figure class="inline-fig"><button class="g-open fit" data-src="../../assets/img/bruxisme-eprouvettes.jpg?v=af1db2fb" data-caption="Tensile specimens ready to print, laid out on the printer build plate" aria-label="Tensile specimens ready to print, laid out on the printer build plate"><img src="../../assets/img/bruxisme-eprouvettes.jpg?v=af1db2fb" alt="Tensile specimens ready to print, laid out on the printer build plate" loading="lazy"></button><figcaption>Tensile specimens ready to print, laid out on the printer build plate</figcaption></figure></section><section class="detail-block reveal"><h2>The test support</h2><p>To compress a splint the way the jaw does, we are designing a <strong>3D-printed jaw</strong> that reproduces the upper dental arch and mounts on the load cell of a 5 kN testing machine.</p><ul><li>The support must be <strong>about ten times stiffer</strong> than the splint, so that the measured deformation is the splint's own.</li><li>A <strong>locating key</strong> makes sure the arch always sits the same way on the splint from one test to the next.</li><li>The support resin is chosen from the datasheets and the first measured moduli.</li></ul><p>The project also let us attend a <strong>digital dental impression</strong> and the modelling of a splint by a dental technician.</p></section><section class="detail-block reveal"><h2>Progress</h2><p>The first tensile and compression tests are done, and tests to failure are planned for December. The report is due in January 2027, with the defence on 21 January. This page will be updated with the results after the defence.</p></section></article>
+  <aside class="detail-aside">
+    <div class="card facts reveal">
+      <p class="kicker">At a glance</p>
+      <dl>
+        <dt>Period</dt><dd>Sept. 2026 – Jan. 2027</dd>
+        <dt>Location</dt><dd>Marseille, France</dd>
+        <dt>Role</dt><dd>Team of three, ongoing</dd>
+      </dl>
+      <p class="kicker">Skills used</p>
+      <ul class="chips"><li>Literature review</li><li>Experimental protocol</li><li>Tensile testing</li><li>Compression testing</li><li>Strain gauges</li><li>Printed dental resins</li><li>Test rig design</li><li>Cross-disciplinary team</li></ul>
+    </div>
+    
+  </aside>
+</div>
+<div class="wrap">
+  <nav class="prev-next" aria-label="Previous / Next">
+    <a class="pn pn-prev" href="mobilis.html"><span class="muted small">Previous</span><strong>Mobilis project</strong></a>
+    <a class="pn pn-next" href="arthrodese-t12-l1.html"><span class="muted small">Next</span><strong>T12–L1 plate</strong></a>
+  </nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="copy">© 2026 Yoan Rousselot</p>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true">
+  <button class="lb-close" aria-label="Close"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-nav lb-prev" aria-label="Previous"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-nav lb-next" aria-label="Next"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+<script src="../../assets/js/main.js?v=9fd43ae2" defer></script>
+</body>
+</html>
